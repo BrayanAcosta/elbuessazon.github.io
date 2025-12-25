@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALCIRA EL BUEN SAZÓN</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: #fff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            border-left: 5px solid #3498db;
+            padding-left: 10px;
+        }
+
+        .services-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .service {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        /* MAPA */
+        .map-container {
+            margin-top: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        iframe {
+            width: 100%;
+            height: 400px;
+            border: 0;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ALCIRA EL BUEN SAZÓN</h1>
+    <p>Desayunos y almuerzos a tun disposicion</p>
+</header>
+
+<section>
+    <h2>¿Quiénes Somos?</h2>
+    <p>
+        Somos un restaurante familiar creado con amor por la buena comida y el deseo de ofrecer una experiencia auténtica a cada cliente. Cada plato que servimos está preparado con ingredientes frescos, recetas tradicionales y el cuidado que solo se encuentra en la cocina hecha con pasión.
+    </p>
+</section>
+
+<section>
+    <h2>Servicios</h2>
+
+    <div class="services-list">
+        <div class="service">
+            <h3>Desayunos</h3>
+            <p>Ofrecemos desayunos a tu gusto</p>
+        </div>
+        <div class="service">
+            <h3>Almuerzos</h3>
+            <p>Almuerzos personalizados a tu disposicion.</p>
+        </div>
+        <div class="service">
+            <h3>Encargos de cenas</h3>
+            <p>Ofrecemos servicios de comidas por encargo.</p>
+        </div>
+    </div>
+</section>
+
+<!-- NUEVA SECCIÓN DE UBICACIÓN -->
+<section>
+    <h2>Ubicación</h2>
+    <p>Visítanos en nuestra sede principal:</p>
+
+    <div class="map-container">
+        <!-- Reemplaza la dirección en el src -->
+		<iframe
+  src="https://www.google.com/maps?q=Carrera+2+%2327-144,+Soacha,+Cundinamarca,+Colombia&z=17&output=embed"
+  width="100%"
+  height="450"
+  style="border:0;"
+  loading="lazy">
+</iframe>
+
+	</div>
+</section>
+
+<section>
+    <h2>Contacto</h2>
+    <p><strong>📍 Dirección:</strong>carrera 2 # 27-144 Soacha, Cundinamarca</p>
+    <p><strong>📞 Teléfono:</strong> +57 3172577053</p>
+    <!--<p><strong>📧 Email:</strong> contacto@tunegocio.com</p>-->
+</section>
+
+<footer>
+    © 2025 Nombre del Negocio - Todos los derechos reservados
+</footer>
+
+</body>
+</html>
